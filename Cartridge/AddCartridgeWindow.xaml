@@ -1,0 +1,31 @@
+﻿<Window x:Class="Cartridge.AddCartridgeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Cartridge"
+        mc:Ignorable="d"
+        Title="Добавить новый картридж" Height="430" Width="380"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <StackPanel Margin="20">
+        <TextBlock Text="Модель картриджа:" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <ComboBox x:Name="ModelComboBox" Height="28" Margin="0,0,0,12"/>
+
+        <TextBlock Text="Начальный статус:" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <ComboBox x:Name="StatusComboBox" Height="28" Margin="0,0,0,12"/>
+
+        <TextBlock Text="Локация (Склад / Коробка):" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <ComboBox x:Name="LocationComboBox" Height="28" Margin="0,0,0,12"/>
+
+        <TextBlock Text="Серийный номер:" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <TextBox x:Name="SerialTextBox" Height="28" VerticalContentAlignment="Center" Margin="0,0,0,12"/>
+
+        <TextBlock Text="Инвентарный номер:" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <TextBox x:Name="InventoryTextBox" Height="28" VerticalContentAlignment="Center" Margin="0,0,0,18"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Width="100" Height="30" Background="#2B7DE9" Foreground="White" Margin="0,0,10,0" Click="Save_Click"/>
+            <Button Content="Отмена" Width="80" Height="30" IsCancel="True"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
